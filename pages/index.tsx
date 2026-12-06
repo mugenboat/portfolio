@@ -10,6 +10,8 @@ import { useLanguage } from "@/components/LanguageContext";
 import QuestLog from "@/components/QuestLog";
 import FacebookVideo from "@/components/FacebookVideo";
 import PixelDivider from "@/components/PixelDivider";
+import HubCalendar from "@/components/HubCalendar";
+import HubTracker from "@/components/HubTracker";
 import { contact, GalleryTab, marketingSkills, tools } from "@/lib/content";
 
 import profile from "@/public/profile.jpg";
@@ -349,17 +351,9 @@ export default function Home() {
               </Carousel>
             )}
 
-            {tab === "calendar" && (
-              <WinBox title="content_calendar.xlsx" className="mx-auto max-w-4xl">
-                <ZoomImage src={calendar} alt={t.gallery.tabs.calendar} hint={t.gallery.open} />
-              </WinBox>
-            )}
+            {tab === "calendar" && <HubCalendar />}
 
-            {tab === "tracker" && (
-              <WinBox title="performance_tracker.xlsx" className="mx-auto max-w-4xl">
-                <ZoomImage src={tracker} alt={t.gallery.tabs.tracker} hint={t.gallery.open} />
-              </WinBox>
-            )}
+            {tab === "tracker" && <HubTracker />}
           </div>
         </div>
       </section>

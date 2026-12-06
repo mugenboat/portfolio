@@ -82,6 +82,27 @@ type Dict = {
     jobs: { period: string; role: string; company: string; bullets: string[] }[];
   };
   contactSection: { line1: string; line2: string; continue: string; body: string; location: string };
+  hub: {
+    month: string;
+    weekdays: string[];
+    legendPost: string;
+    legendAd: string;
+    summary: string;
+    spend: string;
+    impressions: string;
+    clicks: string;
+    engagements: string;
+    ctr: string;
+    post: string;
+    dates: string;
+    objective: string;
+    objectives: { traffic: string; video_views: string };
+    tableTitle: string;
+    audienceTitle: string;
+    female: string;
+    male: string;
+    source: string;
+  };
   dancer: { hi: string; cta: string; hide: string };
   footer: string;
 };
@@ -140,8 +161,8 @@ export const content: Record<Lang, Dict> = {
       desc: {
         videos: "Promotional ads, social reels and campaign content — planned, shot and edited by me.",
         designs: "Selected visuals from monthly content planning and campaign execution.",
-        calendar: "A monthly plan for posts and videos — format, pillar, target audience and ad budget for each day.",
-        tracker: "Monthly tracking across Facebook, Instagram and TikTok: topics, objectives, ad budget and results.",
+        calendar: "My content calendar for November 2026 — every post day across Facebook and Instagram, plus when each boosted post was running.",
+        tracker: "Real results of the posts I boosted on Facebook in November 2026 — spend, impressions, clicks and engagement, and who saw them.",
       },
       open: "Click to view full size",
       watchOn: "More on the brand's page",
@@ -220,6 +241,27 @@ export const content: Record<Lang, Dict> = {
       body: "Interested in Digital Marketing and Content Marketing roles.",
       location: "Based in Chonburi, Thailand",
     },
+    hub: {
+      month: "November 2026",
+      weekdays: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+      legendPost: "Post day (Facebook + Instagram)",
+      legendAd: "Boosted post running",
+      summary: "7 posting days · 14 posts · 6 boosted posts",
+      spend: "Ad spend",
+      impressions: "Impressions",
+      clicks: "Clicks",
+      engagements: "Engagements",
+      ctr: "Avg. CTR",
+      post: "Post",
+      dates: "Dates",
+      objective: "Objective",
+      objectives: { traffic: "Traffic", video_views: "Video views" },
+      tableTitle: "Boosted posts · Facebook",
+      audienceTitle: "Impressions by age & gender",
+      female: "Female",
+      male: "Male",
+      source: "Data from my Creative Hub workspace · updated",
+    },
     dancer: { hi: "Hi! I'm Boat", cta: "Let's work together ▶", hide: "Hide character" },
     footer: "Built by Thanate Janyaswasdi",
   },
@@ -277,8 +319,8 @@ export const content: Record<Lang, Dict> = {
       desc: {
         videos: "โฆษณา รีลโซเชียล และคอนเทนต์แคมเปญ ที่ผมวางแผน ถ่าย และตัดต่อเอง",
         designs: "ตัวอย่างภาพจากแผนคอนเทนต์รายเดือนและแคมเปญ",
-        calendar: "แผนโพสต์และวิดีโอรายเดือน ระบุรูปแบบ หมวดคอนเทนต์ กลุ่มเป้าหมาย และงบโฆษณาของแต่ละวัน",
-        tracker: "ติดตามผลรายเดือนบน Facebook, Instagram และ TikTok ทั้งหัวข้อ วัตถุประสงค์ งบโฆษณา และผลลัพธ์",
+        calendar: "แผนคอนเทนต์เดือนพฤศจิกายน 2569 แสดงทุกวันที่โพสต์บน Facebook และ Instagram และช่วงที่ยิงโฆษณาแต่ละโพสต์",
+        tracker: "ผลจริงของโพสต์ที่ผมยิงโฆษณาบน Facebook เดือนพฤศจิกายน 2569 ทั้งงบ impressions คลิก engagement และกลุ่มคนที่เห็น",
       },
       open: "คลิกเพื่อดูภาพเต็ม",
       watchOn: "ดูเพิ่มเติมที่เพจของแบรนด์",
@@ -356,6 +398,27 @@ export const content: Record<Lang, Dict> = {
       continue: "> Invite to company? ▶ YES / NO",
       body: "สนใจตำแหน่ง Digital Marketing และ Content Marketing",
       location: "อยู่ที่ชลบุรี ประเทศไทย",
+    },
+    hub: {
+      month: "พฤศจิกายน 2569",
+      weekdays: ["จ", "อ", "พ", "พฤ", "ศ", "ส", "อา"],
+      legendPost: "วันโพสต์ (Facebook + Instagram)",
+      legendAd: "ช่วงที่ยิงโฆษณา",
+      summary: "โพสต์ 7 วัน · 14 โพสต์ · ยิงโฆษณา 6 โพสต์",
+      spend: "งบโฆษณา",
+      impressions: "Impressions",
+      clicks: "คลิก",
+      engagements: "Engagements",
+      ctr: "CTR เฉลี่ย",
+      post: "โพสต์",
+      dates: "ช่วงวันที่",
+      objective: "วัตถุประสงค์",
+      objectives: { traffic: "Traffic", video_views: "Video views" },
+      tableTitle: "โพสต์ที่ยิงโฆษณา · Facebook",
+      audienceTitle: "Impressions แยกตามอายุและเพศ",
+      female: "หญิง",
+      male: "ชาย",
+      source: "ข้อมูลจาก Creative Hub ของผม · อัปเดต",
     },
     dancer: { hi: "สวัสดีครับ ผมโบ๊ท!", cta: "มาร่วมงานกัน ▶", hide: "ซ่อนตัวละคร" },
     footer: "สร้างโดย Thanate Janyaswasdi",
