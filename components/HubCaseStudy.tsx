@@ -4,7 +4,7 @@ import { useLanguage } from "./LanguageContext";
 const FB = "bg-[#1877f2]";
 const IG = "bg-pink";
 const TT = "bg-ink";
-const board: string[][] = [[IG, FB, TT], [FB, IG], [TT], [FB, IG], [IG, FB, FB]];
+const board: string[][] = [[IG, FB, TT, IG], [FB, IG, TT], [TT, FB], [FB, IG, IG], [IG, FB, FB, TT, IG]];
 const featureColors = ["bg-sun", "bg-sky", "bg-pink", "bg-grape", "bg-sun", "bg-pink", "bg-sky", "bg-grape"];
 const stack = ["Next.js", "Supabase", "Tailwind CSS", "Gemini AI", "Meta / TikTok Ads CSV"];
 
@@ -15,15 +15,15 @@ export default function HubCaseStudy({ onSeeData }: { onSeeData: () => void }) {
 
   return (
     <div className="container-page">
-      <div className="grid items-start gap-10 lg:grid-cols-2">
+      <div className="grid items-start gap-10 lg:grid-cols-2 lg:items-stretch">
         {/* illustrated app window (not a screenshot) */}
-        <div className="box min-w-0 lg:order-2">
+        <div className="box flex min-w-0 flex-col lg:order-2">
           <div className="win-bar">
             <span>creative_hub.exe</span>
             <span aria-hidden><i /><i /></span>
           </div>
-          <div className="overflow-x-auto p-3">
-            <div className="grid min-w-[440px] grid-cols-5 gap-2" aria-hidden>
+          <div className="flex flex-1 flex-col overflow-x-auto p-3">
+            <div className="grid min-h-[180px] min-w-[440px] flex-1 grid-cols-5 gap-2" aria-hidden>
               {c.columns.map((col, i) => (
                 <div key={col} className="border-[3px] border-ink/25 bg-bg p-1.5">
                   <p className="mb-1.5 truncate font-pixel text-[8px] uppercase">{col}</p>
