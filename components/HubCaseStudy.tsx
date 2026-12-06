@@ -15,7 +15,14 @@ export default function HubCaseStudy({ onSeeData }: { onSeeData: () => void }) {
 
   return (
     <div className="container-page">
-      <div className="grid items-start gap-10 lg:grid-cols-2 lg:items-stretch">
+      <div className="mb-6">
+        <span className="inline-block border-[3px] border-ink bg-sky px-2 py-1.5 font-pixel text-[10px] uppercase sm:text-[11px]">
+          ▶ {c.label}
+        </span>
+        <h2 className="px-title mt-4 text-2xl sm:text-3xl">{c.title}</h2>
+        <p className="mt-2 font-pixel text-[11px] uppercase text-green">{c.subtitle}</p>
+      </div>
+      <div className="grid items-start gap-6 lg:gap-10 lg:grid-cols-2 lg:items-stretch">
         {/* illustrated app window (not a screenshot) */}
         <div className="box flex min-w-0 flex-col lg:order-2">
           <div className="win-bar">
@@ -23,7 +30,7 @@ export default function HubCaseStudy({ onSeeData }: { onSeeData: () => void }) {
             <span aria-hidden><i /><i /></span>
           </div>
           <div className="flex flex-1 flex-col overflow-x-auto p-3">
-            <div className="grid min-h-[180px] min-w-[440px] flex-1 grid-cols-5 gap-2" aria-hidden>
+            <div className="grid min-h-[120px] min-w-[440px] flex-1 grid-cols-5 gap-2" aria-hidden>
               {c.columns.map((col, i) => (
                 <div key={col} className="border-[3px] border-ink/25 bg-bg p-1.5">
                   <p className="mb-1.5 truncate font-pixel text-[8px] uppercase">{col}</p>
@@ -53,19 +60,14 @@ export default function HubCaseStudy({ onSeeData }: { onSeeData: () => void }) {
           </div>
         </div>
 
-        <div className="min-w-0 lg:order-1">
-          <span className="inline-block border-[3px] border-ink bg-sky px-2 py-1.5 font-pixel text-[10px] uppercase sm:text-[11px]">
-            ▶ {c.label}
-          </span>
-          <h2 className="px-title mt-4 text-2xl sm:text-3xl">{c.title}</h2>
-          <p className="mt-2 font-pixel text-[11px] uppercase text-green">{c.subtitle}</p>
-          <div className="box mt-5 p-4">
+        <div className="flex min-w-0 flex-col gap-5 lg:order-1">
+          <div className="box flex-1 p-4">
             <p className="font-pixel text-[11px] uppercase">
               <span className="text-green">!</span> {c.quest}
             </p>
             <p className="mt-2 text-lg leading-snug">{c.questBody}</p>
           </div>
-          <div className="box mt-5 p-4">
+          <div className="box flex-1 p-4">
             <p className="font-pixel text-[11px] uppercase">
               <span className="text-green">»</span> {c.strategy}
             </p>
