@@ -260,7 +260,7 @@ export const content: Record<Lang, Dict> = {
     hubCase: {
       label: "Stage 1-2 : Case study 02",
       title: "Creative Hub",
-      subtitle: "My content workflow app · built with AI",
+      subtitle: "My content workflow app",
       quest: "Quest",
       questBody: "Content plans, files, approvals and ad results were scattered across chats, spreadsheets and Ads Manager exports — hard to see what was in progress and which post actually worked.",
       strategy: "Strategy",
@@ -276,7 +276,7 @@ export const content: Record<Lang, Dict> = {
         { title: "Ads results", body: "Import Meta & TikTok Ads Manager CSVs; ads auto-match to their posts by date and caption." },
         { title: "SEO articles", body: "Write articles with focus keyword, meta title, description and slug." },
       ],
-      lootTitle: "Loot collected (Nov 2026)",
+      lootTitle: "Example",
       loot: [
         { value: "14", label: "posts planned" },
         { value: "6", label: "ads linked to posts" },
@@ -447,7 +447,7 @@ export const content: Record<Lang, Dict> = {
     hubCase: {
       label: "Stage 1-2 : เคสตัวอย่าง 02",
       title: "Creative Hub",
-      subtitle: "เว็บแอปจัดการงานคอนเทนต์ที่ผมสร้างเอง · ใช้ AI ช่วยพัฒนา",
+      subtitle: "เว็บแอปจัดการงานคอนเทนต์ที่ผมสร้างเอง",
       quest: "โจทย์",
       questBody: "แผนคอนเทนต์ ไฟล์งาน การอนุมัติ และผลโฆษณา กระจายอยู่ทั้งในแชต สเปรดชีต และไฟล์จาก Ads Manager ทำให้ดูยากว่างานไหนถึงไหนแล้ว และโพสต์ไหนได้ผลจริง",
       strategy: "กลยุทธ์",
@@ -463,7 +463,7 @@ export const content: Record<Lang, Dict> = {
         { title: "ผลโฆษณา", body: "นำเข้าไฟล์ CSV จาก Meta และ TikTok Ads Manager แล้วจับคู่แอดกับโพสต์ให้อัตโนมัติจากวันที่และแคปชัน" },
         { title: "บทความ SEO", body: "เขียนบทความพร้อม focus keyword, meta title, description และ slug" },
       ],
-      lootTitle: "ของที่เก็บได้ (พ.ย. 2569)",
+      lootTitle: "ตัวอย่าง",
       loot: [
         { value: "14", label: "โพสต์ในแผน" },
         { value: "6", label: "แอดที่จับคู่กับโพสต์" },
