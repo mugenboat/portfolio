@@ -12,6 +12,7 @@ import FacebookVideo from "@/components/FacebookVideo";
 import PixelDivider from "@/components/PixelDivider";
 import HubCalendar from "@/components/HubCalendar";
 import HubTracker from "@/components/HubTracker";
+import HubCaseStudy from "@/components/HubCaseStudy";
 import { contact, GalleryTab, marketingSkills, tools } from "@/lib/content";
 
 import profile from "@/public/profile.jpg";
@@ -266,7 +267,7 @@ export default function Home() {
           </WinBox>
           <div>
             <span className="inline-block border-[3px] border-ink bg-pink px-2 py-1.5 font-pixel text-[10px] uppercase sm:text-[11px]">
-              ★ {t.caseStudy.label}
+              ▶ {t.caseStudy.label}
             </span>
             <h2 className="px-title mt-4 text-2xl sm:text-3xl">{t.caseStudy.title}</h2>
             <p className="mt-2 font-pixel text-[11px] uppercase text-green">{t.caseStudy.brand}</p>
@@ -278,7 +279,7 @@ export default function Home() {
             </div>
             <div className="box mt-5 p-4">
               <p className="font-pixel text-[11px] uppercase">
-                <span className="text-green">⚔</span> {t.caseStudy.strategy}
+                <span className="text-green">»</span> {t.caseStudy.strategy}
               </p>
               <p className="mt-2 text-lg leading-snug">{t.caseStudy.strategyBody}</p>
             </div>
@@ -292,6 +293,13 @@ export default function Home() {
             </ol>
           </div>
         </div>
+      </section>
+
+      <PixelDivider variant="grass" />
+
+      {/* ===== Case study 02: Creative Hub ===== */}
+      <section id="creative-hub" className="scroll-mt-16 py-16 md:py-20">
+        <HubCaseStudy onSeeData={() => openGallery("calendar")} />
       </section>
 
       <PixelDivider variant="bricks" />

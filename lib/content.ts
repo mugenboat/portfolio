@@ -82,6 +82,22 @@ type Dict = {
     jobs: { period: string; role: string; company: string; bullets: string[] }[];
   };
   contactSection: { line1: string; line2: string; continue: string; body: string; location: string };
+  hubCase: {
+    label: string;
+    title: string;
+    subtitle: string;
+    quest: string;
+    questBody: string;
+    strategy: string;
+    strategyBody: string;
+    featuresTitle: string;
+    features: { title: string; body: string }[];
+    lootTitle: string;
+    loot: { value: string; label: string }[];
+    columns: string[];
+    builtWith: string;
+    seeData: string;
+  };
   hub: {
     month: string;
     weekdays: string[];
@@ -241,6 +257,35 @@ export const content: Record<Lang, Dict> = {
       body: "Interested in Digital Marketing and Content Marketing roles.",
       location: "Based in Chonburi, Thailand",
     },
+    hubCase: {
+      label: "Stage 1-2 : Case study 02",
+      title: "Creative Hub",
+      subtitle: "My content workflow app · built with AI",
+      quest: "Quest",
+      questBody: "Content plans, files, approvals and ad results were scattered across chats, spreadsheets and Ads Manager exports — hard to see what was in progress and which post actually worked.",
+      strategy: "Strategy",
+      strategyBody: "I designed and built a web app, with AI as my coding partner, that takes every post from idea to results in one place — and connects each ad back to the content it promoted.",
+      featuresTitle: "Skill tree",
+      features: [
+        { title: "Idea studio", body: "17 content angles as ready formulas, plus AI-generated ideas (Gemini)." },
+        { title: "Kanban board", body: "Drag & drop from idea to published, live for the whole team, with creator / manager permissions." },
+        { title: "Content calendar", body: "Every post by date, with Thai marketing days built in — paydays, 11.11, festivals." },
+        { title: "Campaign briefs", body: "Objective, audience, key message, CTA and budget, linked to every piece of content." },
+        { title: "Review & approval", body: "Comments pinned to a spot or video timestamp, plus approve / request changes." },
+        { title: "Influencer deals", body: "Track each deal from agreed to posted — fees, deadlines and ad rights." },
+        { title: "Ads results", body: "Import Meta & TikTok Ads Manager CSVs; ads auto-match to their posts by date and caption." },
+        { title: "SEO articles", body: "Write articles with focus keyword, meta title, description and slug." },
+      ],
+      lootTitle: "Loot collected (Nov 2026)",
+      loot: [
+        { value: "14", label: "posts planned" },
+        { value: "6", label: "ads linked to posts" },
+        { value: "357", label: "daily ad-metric rows" },
+      ],
+      columns: ["Idea", "In progress", "Review", "Approved", "Published"],
+      builtWith: "Built with",
+      seeData: "See its data: Calendar & Tracker",
+    },
     hub: {
       month: "November 2026",
       weekdays: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
@@ -260,7 +305,7 @@ export const content: Record<Lang, Dict> = {
       audienceTitle: "Impressions by age & gender",
       female: "Female",
       male: "Male",
-      source: "Data from my Creative Hub workspace · updated",
+      source: "Data from Creative Hub, the content app I built · updated",
     },
     dancer: { hi: "Hi! I'm Boat", cta: "Let's work together ▶", hide: "Hide character" },
     footer: "Built by Thanate Janyaswasdi",
@@ -399,6 +444,35 @@ export const content: Record<Lang, Dict> = {
       body: "สนใจตำแหน่ง Digital Marketing และ Content Marketing",
       location: "อยู่ที่ชลบุรี ประเทศไทย",
     },
+    hubCase: {
+      label: "Stage 1-2 : เคสตัวอย่าง 02",
+      title: "Creative Hub",
+      subtitle: "เว็บแอปจัดการงานคอนเทนต์ที่ผมสร้างเอง · ใช้ AI ช่วยพัฒนา",
+      quest: "โจทย์",
+      questBody: "แผนคอนเทนต์ ไฟล์งาน การอนุมัติ และผลโฆษณา กระจายอยู่ทั้งในแชต สเปรดชีต และไฟล์จาก Ads Manager ทำให้ดูยากว่างานไหนถึงไหนแล้ว และโพสต์ไหนได้ผลจริง",
+      strategy: "กลยุทธ์",
+      strategyBody: "ผมออกแบบและสร้างเว็บแอปขึ้นมาเอง โดยใช้ AI ช่วยเขียนโค้ด ให้ทุกโพสต์อยู่ในที่เดียวตั้งแต่ไอเดียจนถึงผลลัพธ์ และเชื่อมผลโฆษณาแต่ละตัวกลับไปที่โพสต์ต้นทาง",
+      featuresTitle: "Skill tree",
+      features: [
+        { title: "คลังไอเดีย", body: "สูตรคอนเทนต์ 17 มุมพร้อมใช้ และให้ AI (Gemini) ช่วยคิดไอเดีย" },
+        { title: "บอร์ดงาน Kanban", body: "ลากวางตั้งแต่ไอเดียจนเผยแพร่ ทั้งทีมเห็นพร้อมกัน แยกสิทธิ์ Creator / Manager" },
+        { title: "ปฏิทินคอนเทนต์", body: "ดูทุกโพสต์ตามวัน พร้อมวันสำคัญทางการตลาดของไทย เช่น วันเงินเดือนออก 11.11 และเทศกาล" },
+        { title: "บรีฟแคมเปญ", body: "วัตถุประสงค์ กลุ่มเป้าหมาย ข้อความหลัก CTA และงบ เชื่อมกับทุกชิ้นงาน" },
+        { title: "รีวิวและอนุมัติ", body: "คอมเมนต์ปักหมุดบนภาพหรือวินาทีในวิดีโอ พร้อมปุ่มอนุมัติหรือขอแก้" },
+        { title: "ดีลอินฟลูเอนเซอร์", body: "ติดตามดีลตั้งแต่ตกลงจนโพสต์ ทั้งค่าจ้าง กำหนดส่ง และสิทธิ์นำไปยิงแอด" },
+        { title: "ผลโฆษณา", body: "นำเข้าไฟล์ CSV จาก Meta และ TikTok Ads Manager แล้วจับคู่แอดกับโพสต์ให้อัตโนมัติจากวันที่และแคปชัน" },
+        { title: "บทความ SEO", body: "เขียนบทความพร้อม focus keyword, meta title, description และ slug" },
+      ],
+      lootTitle: "ของที่เก็บได้ (พ.ย. 2569)",
+      loot: [
+        { value: "14", label: "โพสต์ในแผน" },
+        { value: "6", label: "แอดที่จับคู่กับโพสต์" },
+        { value: "357", label: "แถวข้อมูลโฆษณารายวัน" },
+      ],
+      columns: ["ไอเดีย", "กำลังผลิต", "รอตรวจ", "อนุมัติ", "เผยแพร่"],
+      builtWith: "สร้างด้วย",
+      seeData: "ดูข้อมูลจากระบบ: Calendar และ Tracker",
+    },
     hub: {
       month: "พฤศจิกายน 2569",
       weekdays: ["จ", "อ", "พ", "พฤ", "ศ", "ส", "อา"],
@@ -418,7 +492,7 @@ export const content: Record<Lang, Dict> = {
       audienceTitle: "Impressions แยกตามอายุและเพศ",
       female: "หญิง",
       male: "ชาย",
-      source: "ข้อมูลจาก Creative Hub ของผม · อัปเดต",
+      source: "ข้อมูลจาก Creative Hub เว็บแอปที่ผมสร้างเอง · อัปเดต",
     },
     dancer: { hi: "สวัสดีครับ ผมโบ๊ท!", cta: "มาร่วมงานกัน ▶", hide: "ซ่อนตัวละคร" },
     footer: "สร้างโดย Thanate Janyaswasdi",

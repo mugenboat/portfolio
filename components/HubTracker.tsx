@@ -94,7 +94,7 @@ export default function HubTracker() {
       </div>
 
       <p className="text-center text-xs text-muted">
-        {t.hub.source} {snapshotDate}
+        <a href="#creative-hub" className="underline-offset-2 hover:text-green hover:underline">{t.hub.source} {snapshotDate}</a>
       </p>
     </div>
   );

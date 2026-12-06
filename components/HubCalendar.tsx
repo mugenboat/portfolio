@@ -64,7 +64,7 @@ export default function HubCalendar() {
         </div>
         <p className="mt-4 border-t-[3px] border-dotted border-ink/30 pt-3 font-pixel text-[10px] uppercase text-green">{t.hub.summary}</p>
         <p className="mt-2 text-xs text-muted">
-          {t.hub.source} {snapshotDate}
+          <a href="#creative-hub" className="underline-offset-2 hover:text-green hover:underline">{t.hub.source} {snapshotDate}</a>
         </p>
       </div>
     </div>
