@@ -1,4 +1,6 @@
+import Image from "next/image";
 import { useLanguage } from "./LanguageContext";
+import gscShot from "@/assets/work/seo-search-console.png";
 
 // Google Search Console, last 28 days vs previous 28 days (screenshot 2026-12-08).
 // "Before" values are derived from the % change GSC shows: 108/(1+5.35)≈17, 6,270/(1+7.28)≈757, 39/(1+18.5)=2.
@@ -102,6 +104,18 @@ export default function SeoCaseStudy() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* real screenshot */}
+      <div className="box mx-auto mt-10 max-w-4xl">
+        <div className="win-bar">
+          <span>search_console_screenshot.png</span>
+          <span aria-hidden><i /><i /></span>
+        </div>
+        <a href={gscShot.src} target="_blank" rel="noopener noreferrer" title={c.screenshot} className="block">
+          <Image src={gscShot} alt={c.screenshot} placeholder="blur" className="h-auto w-full" sizes="(min-width: 1024px) 896px, 100vw" />
+        </a>
+        <p className="border-t-4 border-ink bg-bg px-3 py-2 text-center text-xs text-muted">{c.screenshot}</p>
       </div>
     </div>
   );
