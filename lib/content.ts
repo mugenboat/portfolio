@@ -115,6 +115,7 @@ type Dict = {
     period: string;
     approx: string;
     screenshot: string;
+    screenshot2: string;
   };
   hub: {
     month: string;
@@ -320,7 +321,8 @@ export const content: Record<Lang, Dict> = {
       after: "After",
       period: "Last 28 days vs the previous 28 days · Google Search Console",
       approx: "Before values are calculated from the % change shown in Search Console.",
-      screenshot: "Real screenshot from Google Search Console",
+      screenshot: "Google Search Console · clicks and impressions",
+      screenshot2: "Google Rich Results Test · 2 valid structured-data items (Article, Organization)",
     },
     hub: {
       month: "November 2026",
@@ -525,7 +527,8 @@ export const content: Record<Lang, Dict> = {
       after: "หลัง",
       period: "28 วันล่าสุด เทียบกับ 28 วันก่อนหน้า · Google Search Console",
       approx: "ค่า \"ก่อน\" คำนวณจาก % ที่เพิ่มขึ้นใน Search Console",
-      screenshot: "ภาพหน้าจอจริงจาก Google Search Console",
+      screenshot: "Google Search Console · คลิกและการแสดงผล",
+      screenshot2: "Google Rich Results Test · พบ structured data ถูกต้อง 2 รายการ (บทความ, องค์กร)",
     },
     hub: {
       month: "พฤศจิกายน 2569",
