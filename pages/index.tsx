@@ -13,6 +13,7 @@ import PixelDivider from "@/components/PixelDivider";
 import HubCalendar from "@/components/HubCalendar";
 import HubTracker from "@/components/HubTracker";
 import HubCaseStudy from "@/components/HubCaseStudy";
+import SeoCaseStudy from "@/components/SeoCaseStudy";
 import { contact, GalleryTab, marketingSkills, tools } from "@/lib/content";
 
 import profile from "@/public/profile.jpg";
@@ -300,6 +301,13 @@ export default function Home() {
       {/* ===== Case study 02: Creative Hub ===== */}
       <section id="creative-hub" className="scroll-mt-16 py-16 md:py-20">
         <HubCaseStudy onSeeData={() => openGallery("calendar")} />
+      </section>
+
+      <PixelDivider variant="coins" />
+
+      {/* ===== Case study 03: SEO ===== */}
+      <section id="seo-case" className="section-band scroll-mt-16 py-16 md:py-20">
+        <SeoCaseStudy />
       </section>
 
       <PixelDivider variant="bricks" />

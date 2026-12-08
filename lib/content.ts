@@ -98,6 +98,23 @@ type Dict = {
     builtWith: string;
     seeData: string;
   };
+  seoCase: {
+    label: string;
+    title: string;
+    subtitle: string;
+    quest: string;
+    questBody: string;
+    strategy: string;
+    strategyBody: string;
+    clicks: string;
+    impressions: string;
+    topPage: string;
+    topPageName: string;
+    before: string;
+    after: string;
+    period: string;
+    approx: string;
+  };
   hub: {
     month: string;
     weekdays: string[];
@@ -286,6 +303,23 @@ export const content: Record<Lang, Dict> = {
       builtWith: "Built with",
       seeData: "See its data: Calendar & Tracker",
     },
+    seoCase: {
+      label: "Stage 1-3 : Case study 03",
+      title: "Found on Google",
+      subtitle: "SEO · Brand website (WordPress)",
+      quest: "Quest",
+      questBody: "The brand's website was barely showing up on Google, so customers searching for goat milk were finding other sites instead.",
+      strategy: "Strategy",
+      strategyBody: "I improved the site for search — a clearer page structure, product pages built around what Thai customers actually search for, and content written for both Google and AI answers (SEO, AEO, GEO).",
+      clicks: "Clicks from Google",
+      impressions: "Impressions on Google",
+      topPage: "Top page",
+      topPageName: "Goat milk page",
+      before: "Before",
+      after: "After",
+      period: "Last 28 days vs the previous 28 days · Google Search Console",
+      approx: "Before values are calculated from the % change shown in Search Console.",
+    },
     hub: {
       month: "November 2026",
       weekdays: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
@@ -472,6 +506,23 @@ export const content: Record<Lang, Dict> = {
       columns: ["ไอเดีย", "กำลังผลิต", "รอตรวจ", "อนุมัติ", "เผยแพร่"],
       builtWith: "สร้างด้วย",
       seeData: "ดูข้อมูลจากระบบ: Calendar และ Tracker",
+    },
+    seoCase: {
+      label: "Stage 1-3 : เคสตัวอย่าง 03",
+      title: "Found on Google",
+      subtitle: "SEO · เว็บไซต์แบรนด์ (WordPress)",
+      quest: "โจทย์",
+      questBody: "เว็บไซต์ของแบรนด์แทบไม่ขึ้นบน Google คนที่ค้นหานมแพะจึงไปเจอเว็บอื่นแทน",
+      strategy: "กลยุทธ์",
+      strategyBody: "ผมปรับเว็บให้รองรับการค้นหา ทั้งจัดโครงสร้างหน้าให้ชัดเจน ทำหน้าสินค้าตามคำที่ลูกค้าไทยค้นหาจริง และเขียนเนื้อหาให้เหมาะทั้งกับ Google และคำตอบของ AI (SEO, AEO, GEO)",
+      clicks: "คลิกจาก Google",
+      impressions: "การแสดงผลบน Google",
+      topPage: "หน้าที่ดีที่สุด",
+      topPageName: "หน้านมแพะ",
+      before: "ก่อน",
+      after: "หลัง",
+      period: "28 วันล่าสุด เทียบกับ 28 วันก่อนหน้า · Google Search Console",
+      approx: "ค่า \"ก่อน\" คำนวณจาก % ที่เพิ่มขึ้นใน Search Console",
     },
     hub: {
       month: "พฤศจิกายน 2569",
