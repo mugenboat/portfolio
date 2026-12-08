@@ -77,8 +77,8 @@ export default function HubCaseStudy({ onSeeData }: { onSeeData: () => void }) {
       </div>
 
       {/* skill tree */}
-      <h3 className="px-title mt-14 text-center text-lg sm:text-xl">{c.featuresTitle}</h3>
-      <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+      <h3 className="mt-10 inline-block border-[3px] border-ink bg-paper px-2 py-1.5 font-pixel text-[11px] uppercase sm:text-xs">{c.featuresTitle}</h3>
+      <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {c.features.map((f, i) => (
           <div key={f.title} className="box p-4">
             <div className="flex items-center gap-2">

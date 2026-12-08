@@ -283,7 +283,7 @@ export const content: Record<Lang, Dict> = {
       questBody: "Content plans, files, approvals and ad results were scattered across chats, spreadsheets and Ads Manager exports — hard to see what was in progress and which post actually worked.",
       strategy: "Strategy",
       strategyBody: "I designed and built a web app, with AI as my coding partner, that takes every post from idea to results in one place — and connects each ad back to the content it promoted.",
-      featuresTitle: "Skill tree",
+      featuresTitle: "Creative Hub · Features",
       features: [
         { title: "Idea studio", body: "17 content angles as ready formulas, plus AI-generated ideas (Gemini)." },
         { title: "Kanban board", body: "Drag & drop from idea to published, live for the whole team, with creator / manager permissions." },
@@ -488,7 +488,7 @@ export const content: Record<Lang, Dict> = {
       questBody: "แผนคอนเทนต์ ไฟล์งาน การอนุมัติ และผลโฆษณา กระจายอยู่ทั้งในแชต สเปรดชีต และไฟล์จาก Ads Manager ทำให้ดูยากว่างานไหนถึงไหนแล้ว และโพสต์ไหนได้ผลจริง",
       strategy: "กลยุทธ์",
       strategyBody: "ผมออกแบบและสร้างเว็บแอปขึ้นมาเอง โดยใช้ AI ช่วยเขียนโค้ด ให้ทุกโพสต์อยู่ในที่เดียวตั้งแต่ไอเดียจนถึงผลลัพธ์ และเชื่อมผลโฆษณาแต่ละตัวกลับไปที่โพสต์ต้นทาง",
-      featuresTitle: "Skill tree",
+      featuresTitle: "ฟีเจอร์ของ Creative Hub",
       features: [
         { title: "คลังไอเดีย", body: "สูตรคอนเทนต์ 17 มุมพร้อมใช้ และให้ AI (Gemini) ช่วยคิดไอเดีย" },
         { title: "บอร์ดงาน Kanban", body: "ลากวางตั้งแต่ไอเดียจนเผยแพร่ ทั้งทีมเห็นพร้อมกัน แยกสิทธิ์ Creator / Manager" },
