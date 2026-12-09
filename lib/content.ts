@@ -116,6 +116,11 @@ type Dict = {
     approx: string;
     screenshot: string;
     screenshot2: string;
+    screenshot3: string;
+    visitors: string;
+    users: string;
+    views: string;
+    visitorsNote: string;
   };
   hub: {
     month: string;
@@ -323,6 +328,11 @@ export const content: Record<Lang, Dict> = {
       approx: "Before values are calculated from the % change shown in Search Console.",
       screenshot: "Google Search Console · clicks and impressions",
       screenshot2: "Google Rich Results Test · 2 valid structured-data items (Article, Organization)",
+      screenshot3: "Google Analytics 4 · last 30 days. GA4 started tracking on 9 Nov 2026, so the % vs the previous period isn't a like-for-like comparison.",
+      visitors: "Website visitors · GA4, 30 days",
+      users: "active users",
+      views: "page views",
+      visitorsNote: "Tracking set up from day one (9 Nov 2026) to measure the redesign.",
     },
     hub: {
       month: "November 2026",
@@ -529,6 +539,11 @@ export const content: Record<Lang, Dict> = {
       approx: "ค่า \"ก่อน\" คำนวณจาก % ที่เพิ่มขึ้นใน Search Console",
       screenshot: "Google Search Console · คลิกและการแสดงผล",
       screenshot2: "Google Rich Results Test · พบ structured data ถูกต้อง 2 รายการ (บทความ, องค์กร)",
+      screenshot3: "Google Analytics 4 · 30 วันล่าสุด GA4 เริ่มเก็บข้อมูล 9 พ.ย. 2569 จึงใช้ % เทียบกับช่วงก่อนหน้าไม่ได้",
+      visitors: "คนเข้าเว็บ · GA4, 30 วัน",
+      users: "ผู้ใช้",
+      views: "การดูหน้า",
+      visitorsNote: "ติดตั้งระบบวัดผลตั้งแต่วันแรก (9 พ.ย. 2569) เพื่อวัดผลการปรับเว็บ",
     },
     hub: {
       month: "พฤศจิกายน 2569",

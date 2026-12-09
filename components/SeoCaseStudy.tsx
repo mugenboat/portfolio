@@ -2,6 +2,7 @@ import Image from "next/image";
 import { useLanguage } from "./LanguageContext";
 import gscShot from "@/assets/work/seo-search-console.png";
 import richShot from "@/assets/work/seo-rich-results.png";
+import ga4Shot from "@/assets/work/seo-ga4.png";
 
 // Google Search Console, last 28 days vs previous 28 days (screenshot 2026-12-08).
 // "Before" values are derived from the % change GSC shows: 108/(1+5.35)≈17, 6,270/(1+7.28)≈757, 39/(1+18.5)=2.
@@ -56,7 +57,7 @@ export default function SeoCaseStudy() {
 
         <div className="box flex min-w-0 flex-col">
           <div className="win-bar">
-            <span>search_console.exe</span>
+            <span>seo_results.exe</span>
             <span aria-hidden><i /><i /></span>
           </div>
           <div className="flex flex-1 flex-col gap-4 p-4">
@@ -86,6 +87,17 @@ export default function SeoCaseStudy() {
               </p>
             </div>
 
+            <div className="border-4 border-ink bg-pink px-3 py-2.5 shadow-px-sm">
+              <p className="font-pixel text-[9px] uppercase">{c.visitors}</p>
+              <p className="mt-1.5 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <span className="font-pixel text-lg">396</span>
+                <span className="text-sm">{c.users}</span>
+                <span className="font-pixel text-lg">747</span>
+                <span className="text-sm">{c.views}</span>
+              </p>
+              <p className="mt-1 text-xs">{c.visitorsNote}</p>
+            </div>
+
             {/* before / after */}
             <div className="space-y-3 border-t-[3px] border-dotted border-ink/30 pt-3">
               <div className="space-y-1.5">
@@ -108,9 +120,10 @@ export default function SeoCaseStudy() {
       </div>
 
       {/* real screenshots */}
-      <div className="mt-10 grid items-start gap-6 lg:grid-cols-[1.4fr_1fr]">
+      <div className="mt-10 grid items-start gap-6 lg:grid-cols-2">
         {[
           { img: gscShot, file: "search_console.png", caption: c.screenshot },
+          { img: ga4Shot, file: "google_analytics.png", caption: c.screenshot3 },
           { img: richShot, file: "rich_results_test.png", caption: c.screenshot2 },
         ].map(s => (
           <div key={s.file} className="box min-w-0">
