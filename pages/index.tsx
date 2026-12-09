@@ -18,8 +18,6 @@ import { contact, GalleryTab, marketingSkills, tools } from "@/lib/content";
 
 import profile from "@/public/profile.jpg";
 import profilePixel from "@/assets/profile-pixel.png";
-import calendar from "@/assets/work/content-calendar.jpg";
-import tracker from "@/assets/work/performance-tracker.jpg";
 import design1 from "@/assets/work/design-1.jpg";
 import design2 from "@/assets/work/design-2.jpg";
 import design3 from "@/assets/work/design-3.jpg";
@@ -31,6 +29,8 @@ import video2 from "@/assets/work/video-2.jpg";
 import video3 from "@/assets/work/video-3.jpg";
 import cardInfluencer from "@/assets/work/card-influencer.png";
 import cardAds from "@/assets/work/card-ads.png";
+import cardCalendar from "@/assets/work/card-calendar.png";
+import cardTracker from "@/assets/work/card-tracker.png";
 
 const designs = [design1, design2, design3, design4, design5, design6];
 const videoThumbs = [video1, video2, video3];
@@ -116,8 +116,8 @@ export default function Home() {
         <Image key={i} src={v} alt="" className="h-full w-full object-cover" sizes="120px" />
       ))}
     </div>,
-    <Image key="c" src={calendar} alt="" className="h-full w-full object-cover object-top" sizes="360px" />,
-    <Image key="t" src={tracker} alt="" className="h-full w-full object-cover object-left-top" sizes="360px" />,
+    <Image key="c" src={cardCalendar} alt="" className="pixelated h-full w-full object-cover" sizes="360px" />,
+    <Image key="t" src={cardTracker} alt="" className="pixelated h-full w-full object-cover" sizes="360px" />,
     <div key="d" className="grid h-full grid-cols-3 gap-1 bg-ink p-1">
       {[design1, design3, design4].map((d, i) => (
         <Image key={i} src={d} alt="" className="h-full w-full object-cover" sizes="120px" />
