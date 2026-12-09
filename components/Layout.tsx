@@ -42,9 +42,9 @@ export default function Layout({ children }: { children: ReactNode }) {
 
   const links = [
     { href: "#work", label: t.nav.work },
-    { href: "#experience", label: t.nav.experience },
-    { href: "#case-study", label: t.nav.caseStudy },
     { href: "#gallery", label: t.nav.gallery },
+    { href: "#case-study", label: t.nav.caseStudy },
+    { href: "#experience", label: t.nav.experience },
     { href: "#inventory", label: t.nav.inventory },
     { href: "#contact", label: t.nav.contact },
   ];

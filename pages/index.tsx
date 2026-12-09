@@ -243,12 +243,65 @@ export default function Home() {
 
       <PixelDivider variant="bricks" />
 
-      {/* ===== Experience ===== */}
-      <section id="experience" className="scroll-mt-16 py-16 md:py-20">
+      {/* ===== Gallery ===== */}
+      <section id="gallery" className="scroll-mt-16 py-16 md:py-20">
         <div className="container-page">
-          <h2 className="section-title">{t.experience.title}</h2>
-          <p className="section-sub">{t.experience.sub}</p>
-          <QuestLog />
+          <h2 className="section-title">{t.gallery.title}</h2>
+          <p className="section-sub !mb-8">{t.gallery.sub}</p>
+
+          <div role="tablist" aria-label={t.gallery.title} className="mb-6 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:justify-center">
+            {(Object.keys(t.gallery.tabs) as GalleryTab[]).map(k => (
+              <button
+                key={k}
+                type="button"
+                role="tab"
+                id={`tab-${k}`}
+                aria-selected={tab === k}
+                aria-controls="gallery-panel"
+                onClick={() => setTab(k)}
+                className={`border-4 border-ink px-3 py-2.5 font-pixel text-[10px] uppercase transition-transform sm:text-[11px] ${
+                  tab === k ? "translate-x-1 translate-y-1 bg-ink text-sun" : "bg-paper shadow-px-sm hover:bg-sun"
+                }`}
+              >
+                {t.gallery.tabs[k]}
+              </button>
+            ))}
+          </div>
+
+          <div id="gallery-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
+            <p className="mx-auto mb-8 max-w-2xl text-center text-muted">{t.gallery.desc[tab]}</p>
+
+            {tab === "videos" && (
+              <>
+                <Carousel label={t.gallery.tabs.videos}>
+                  {facebookVideos.map((url, i) => (
+                    <div key={url} className={`${slide} overflow-hidden`}>
+                      <FacebookVideo url={url} title={`${t.gallery.tabs.videos} ${i + 1}`} />
+                    </div>
+                  ))}
+                </Carousel>
+                <p className="mt-3 text-center">
+                  <a href={contact.brandFacebook} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-pixel text-[11px] uppercase text-green hover:underline">
+                    {t.gallery.watchOn} <ArrowUpRightIcon className="h-3.5 w-3.5" />
+                  </a>
+                </p>
+              </>
+            )}
+
+            {tab === "designs" && (
+              <Carousel label={t.gallery.tabs.designs}>
+                {designs.map((d, i) => (
+                  <div key={i} className={slide}>
+                    <ZoomImage src={d} alt={`${t.gallery.tabs.designs} ${i + 1}`} hint={t.gallery.open} imgClass="aspect-[4/5] w-full object-cover" />
+                  </div>
+                ))}
+              </Carousel>
+            )}
+
+            {tab === "calendar" && <HubCalendar />}
+
+            {tab === "tracker" && <HubTracker />}
+          </div>
         </div>
       </section>
 
@@ -312,65 +365,12 @@ export default function Home() {
 
       <PixelDivider variant="bricks" />
 
-      {/* ===== Gallery ===== */}
-      <section id="gallery" className="scroll-mt-16 py-16 md:py-20">
+      {/* ===== Experience ===== */}
+      <section id="experience" className="scroll-mt-16 py-16 md:py-20">
         <div className="container-page">
-          <h2 className="section-title">{t.gallery.title}</h2>
-          <p className="section-sub !mb-8">{t.gallery.sub}</p>
-
-          <div role="tablist" aria-label={t.gallery.title} className="mb-6 grid grid-cols-2 gap-3 sm:flex sm:flex-wrap sm:justify-center">
-            {(Object.keys(t.gallery.tabs) as GalleryTab[]).map(k => (
-              <button
-                key={k}
-                type="button"
-                role="tab"
-                id={`tab-${k}`}
-                aria-selected={tab === k}
-                aria-controls="gallery-panel"
-                onClick={() => setTab(k)}
-                className={`border-4 border-ink px-3 py-2.5 font-pixel text-[10px] uppercase transition-transform sm:text-[11px] ${
-                  tab === k ? "translate-x-1 translate-y-1 bg-ink text-sun" : "bg-paper shadow-px-sm hover:bg-sun"
-                }`}
-              >
-                {t.gallery.tabs[k]}
-              </button>
-            ))}
-          </div>
-
-          <div id="gallery-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
-            <p className="mx-auto mb-8 max-w-2xl text-center text-muted">{t.gallery.desc[tab]}</p>
-
-            {tab === "videos" && (
-              <>
-                <Carousel label={t.gallery.tabs.videos}>
-                  {facebookVideos.map((url, i) => (
-                    <div key={url} className={`${slide} overflow-hidden`}>
-                      <FacebookVideo url={url} title={`${t.gallery.tabs.videos} ${i + 1}`} />
-                    </div>
-                  ))}
-                </Carousel>
-                <p className="mt-3 text-center">
-                  <a href={contact.brandFacebook} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-pixel text-[11px] uppercase text-green hover:underline">
-                    {t.gallery.watchOn} <ArrowUpRightIcon className="h-3.5 w-3.5" />
-                  </a>
-                </p>
-              </>
-            )}
-
-            {tab === "designs" && (
-              <Carousel label={t.gallery.tabs.designs}>
-                {designs.map((d, i) => (
-                  <div key={i} className={slide}>
-                    <ZoomImage src={d} alt={`${t.gallery.tabs.designs} ${i + 1}`} hint={t.gallery.open} imgClass="aspect-[4/5] w-full object-cover" />
-                  </div>
-                ))}
-              </Carousel>
-            )}
-
-            {tab === "calendar" && <HubCalendar />}
-
-            {tab === "tracker" && <HubTracker />}
-          </div>
+          <h2 className="section-title">{t.experience.title}</h2>
+          <p className="section-sub">{t.experience.sub}</p>
+          <QuestLog />
         </div>
       </section>
 
