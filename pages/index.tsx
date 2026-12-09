@@ -189,7 +189,7 @@ export default function Home() {
         </div>
       </section>
 
-      <PixelDivider variant="grass" />
+      <PixelDivider variant="grass" cat />
 
       {/* ===== Intro + work ===== */}
       <section id="work" className="section-band scroll-mt-16 py-16 md:py-20">

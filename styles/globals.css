@@ -147,3 +147,32 @@
   height: calc(8px * var(--k));
   background-image: url("../assets/dividers/castle.png");
 }
+
+/* Black cat sitting on the hero grass (sprite: 6 frames of 20x16) */
+.pixel-cat {
+  --ck: 3;
+  position: absolute;
+  left: 9%;
+  bottom: calc(5px * var(--k));
+  width: calc(20px * var(--ck));
+  height: calc(16px * var(--ck));
+  background: url("../assets/cat.png") 0 0 / auto 100% no-repeat;
+  image-rendering: pixelated;
+  animation: cat-idle 1.8s steps(6) infinite;
+  pointer-events: auto;
+}
+@keyframes cat-idle {
+  to {
+    background-position: calc(20px * var(--ck) * -6) 0;
+  }
+}
+@media (min-width: 768px) {
+  .pixel-cat {
+    --ck: 4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pixel-cat {
+    animation: none;
+  }
+}
