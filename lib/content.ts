@@ -142,6 +142,10 @@ type Dict = {
     female: string;
     male: string;
     source: string;
+    analyzeTitle: string;
+    insights: { tag: string; text: string; next?: string }[];
+    nextLabel: string;
+    analyzeShot: string;
   };
   dancer: { hi: string; cta: string; hide: string };
   footer: string;
@@ -354,6 +358,14 @@ export const content: Record<Lang, Dict> = {
       female: "Female",
       male: "Male",
       source: "Data from Creative Hub, the content app I built · updated",
+      analyzeTitle: "Analysis · what the numbers say",
+      insights: [
+        { tag: "Best value", text: "The goat-milk video post “Morning, noon or before bed…” — ฿0.06 per engagement, about 16× cheaper than the most expensive ad." },
+        { tag: "Most expensive", text: "“💙 Love… something good to pass on every day” — ฿0.94 per engagement.", next: "Change the creative or lower its budget." },
+        { tag: "Best audience", text: "Men aged 25–34 responded at the lowest cost, yet most impressions went to people aged 55+.", next: "Test an audience focused on 25–34." },
+      ],
+      nextLabel: "Next step",
+      analyzeShot: "Summary card from Creative Hub (ads results page)",
     },
     dancer: { hi: "Hi! I'm Boat", cta: "Let's work together ▶", hide: "Hide character" },
     footer: "Built by Thanate Janyaswasdi",
@@ -565,6 +577,14 @@ export const content: Record<Lang, Dict> = {
       female: "หญิง",
       male: "ชาย",
       source: "ข้อมูลจาก Creative Hub เว็บแอปที่ผมสร้างเอง · อัปเดต",
+      analyzeTitle: "วิเคราะห์ · ตัวเลขบอกอะไร",
+      insights: [
+        { tag: "คุ้มที่สุด", text: "โพสต์วิดีโอนมแพะ “เช้า กลางวัน หรือก่อนนอน…” ฿0.06 ต่อ engagement ถูกกว่าแอดที่แพงที่สุดประมาณ 16 เท่า" },
+        { tag: "แพงที่สุด", text: "“💙 ความรัก…คือสิ่งดี ๆ ที่ส่งต่อได้ในทุกวัน” ฿0.94 ต่อ engagement", next: "เปลี่ยนชิ้นงานใหม่ หรือลดงบ" },
+        { tag: "กลุ่มที่ตอบสนองดีที่สุด", text: "ผู้ชายอายุ 25–34 ต้นทุนต่ำที่สุด แต่ impressions ส่วนใหญ่ไปอยู่ที่กลุ่มอายุ 55 ขึ้นไป", next: "ทดลองยิงกลุ่ม 25–34 โดยเฉพาะ" },
+      ],
+      nextLabel: "ทำต่อ",
+      analyzeShot: "การ์ดสรุปจาก Creative Hub (หน้าผลโฆษณา)",
     },
     dancer: { hi: "สวัสดีครับ ผมโบ๊ท!", cta: "มาร่วมงานกัน ▶", hide: "ซ่อนตัวละคร" },
     footer: "สร้างโดย Thanate Janyaswasdi",

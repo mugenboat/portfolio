@@ -1,4 +1,6 @@
+import Image from "next/image";
 import { useLanguage } from "./LanguageContext";
+import analysisShot from "@/assets/work/hub-analysis.png";
 import { audience, boostedPosts, snapshotDate, totals } from "@/lib/creativeHub";
 
 const num = (n: number) => n.toLocaleString("en-US");
@@ -90,6 +92,40 @@ export default function HubTracker() {
               </div>
             );
           })}
+        </div>
+      </div>
+
+      {/* analysis */}
+      <div className="box">
+        <div className="win-bar">
+          <span>analysis.exe</span>
+          <span aria-hidden><i /><i /></span>
+        </div>
+        <div className="p-5">
+          <h4 className="font-pixel text-[11px] uppercase">{t.hub.analyzeTitle}</h4>
+          <ol className="mt-4 space-y-3">
+            {t.hub.insights.map((ins, i) => (
+              <li key={ins.tag} className="flex gap-3">
+                <span className={`mt-0.5 h-fit shrink-0 border-[3px] border-ink px-1.5 font-pixel text-[10px] ${["bg-sun", "bg-pink", "bg-sky"][i]}`}>{i + 1}</span>
+                <div className="leading-snug">
+                  <p>
+                    <span className="font-semibold">{ins.tag}:</span> {ins.text}
+                  </p>
+                  {ins.next && (
+                    <p className="mt-1 text-sm text-green">
+                      <span className="font-pixel text-[9px] uppercase">{t.hub.nextLabel} »</span> {ins.next}
+                    </p>
+                  )}
+                </div>
+              </li>
+            ))}
+          </ol>
+          <figure className="mt-5 border-t-[3px] border-dotted border-ink/30 pt-4">
+            <a href={analysisShot.src} target="_blank" rel="noopener noreferrer" className="block border-[3px] border-ink bg-white" title={t.hub.analyzeShot}>
+              <Image src={analysisShot} alt={t.hub.analyzeShot} className="h-auto w-full max-w-[640px]" sizes="640px" />
+            </a>
+            <figcaption className="mt-2 text-xs text-muted">{t.hub.analyzeShot}</figcaption>
+          </figure>
         </div>
       </div>
 
