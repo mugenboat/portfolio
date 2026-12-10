@@ -178,7 +178,7 @@ export const content: Record<Lang, Dict> = {
       cards: [
         { title: "Short-form video", body: "Plan, shoot and edit reels with a phone, CapCut and Canva — ideas, hooks and scripts from current trends." },
         { title: "Content calendar", body: "Monthly plans for posts and videos: format, pillar, audience and ad budget for each day." },
-        { title: "Performance tracker", body: "Tracking topics, objectives, ad spend and results across Facebook, Instagram and TikTok." },
+        { title: "Tracker & Analyze", body: "Tracking ad results and analyzing what worked — spend, clicks, engagement and audience — to plan the next posts." },
         { title: "Content design", body: "On-brand visuals created for monthly content plans and campaigns." },
         { title: "Influencer collab", body: "End to end: outreach, briefing, negotiation, product seeding, content review and post tracking." },
         { title: "Paid social ads", body: "Facebook Ads and TikTok Ads campaigns that grow reach, engagement and website traffic." },
@@ -197,7 +197,7 @@ export const content: Record<Lang, Dict> = {
     gallery: {
       title: "Videos & designs",
       sub: "← swipe to play →",
-      tabs: { videos: "Videos", designs: "Designs", calendar: "Calendar", tracker: "Tracker" },
+      tabs: { videos: "Videos", designs: "Designs", calendar: "Calendar", tracker: "Tracker & Analyze" },
       desc: {
         videos: "Promotional ads, social reels and campaign content — planned, shot and edited by me.",
         designs: "Selected visuals from monthly content planning and campaign execution.",
@@ -389,7 +389,7 @@ export const content: Record<Lang, Dict> = {
       cards: [
         { title: "วิดีโอสั้น", body: "วางแผน ถ่าย และตัดต่อรีลด้วยมือถือ CapCut และ Canva รวมถึงคิดไอเดีย hook และสคริปต์จากเทรนด์" },
         { title: "Content calendar", body: "แผนโพสต์และวิดีโอรายเดือน ระบุรูปแบบ หมวดคอนเทนต์ กลุ่มเป้าหมาย และงบโฆษณาของแต่ละวัน" },
-        { title: "ติดตามผลคอนเทนต์", body: "ติดตามหัวข้อ วัตถุประสงค์ งบโฆษณา และผลลัพธ์บน Facebook, Instagram และ TikTok" },
+        { title: "ติดตามและวิเคราะห์ผล", body: "ติดตามผลโฆษณาและวิเคราะห์ว่าอะไรได้ผล ทั้งงบ คลิก engagement และกลุ่มคนที่เห็น เพื่อวางแผนโพสต์ต่อไป" },
         { title: "ออกแบบคอนเทนต์", body: "ภาพคอนเทนต์ตามแผนรายเดือนและแคมเปญ ให้ตรงกับแบรนด์" },
         { title: "งานอินฟลูเอนเซอร์", body: "ครบวงจร ตั้งแต่ติดต่อ บรีฟ ต่อรอง ส่งสินค้า ตรวจคอนเทนต์ จนถึงติดตามโพสต์" },
         { title: "โฆษณาโซเชียล", body: "ดูแลแคมเปญ Facebook Ads และ TikTok Ads เพื่อเพิ่ม reach, engagement และทราฟฟิกเข้าเว็บไซต์" },
@@ -408,7 +408,7 @@ export const content: Record<Lang, Dict> = {
     gallery: {
       title: "Videos & designs",
       sub: "← ปัดเพื่อดูเพิ่ม →",
-      tabs: { videos: "วิดีโอ", designs: "งานดีไซน์", calendar: "แผนคอนเทนต์", tracker: "ตารางติดตามผล" },
+      tabs: { videos: "วิดีโอ", designs: "งานดีไซน์", calendar: "แผนคอนเทนต์", tracker: "ติดตามและวิเคราะห์ผล" },
       desc: {
         videos: "โฆษณา รีลโซเชียล และคอนเทนต์แคมเปญ ที่ผมวางแผน ถ่าย และตัดต่อเอง",
         designs: "ตัวอย่างภาพจากแผนคอนเทนต์รายเดือนและแคมเปญ",

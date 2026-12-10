@@ -33,7 +33,7 @@ export default function HubTracker() {
       {/* per-post table */}
       <div className="box">
         <div className="win-bar">
-          <span>performance_tracker · {t.hub.tableTitle}</span>
+          <span>tracker_analyze · {t.hub.tableTitle}</span>
           <span aria-hidden><i /><i /></span>
         </div>
         <div className="overflow-x-auto">
